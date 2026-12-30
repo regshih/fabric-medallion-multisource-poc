@@ -17,9 +17,9 @@
   },
   "dependencies": {
     "@microsoft/rayfin-auth-provider-fabric": "1.36.2",
-    "@microsoft/rayfin-client": "1.36.2",
-    "@microsoft/rayfin-connector-fabric-graphql": "1.36.2",
-    "@microsoft/rayfin-connectors": "1.36.2",
+    "@microsoft/rayfin-client": "2.2.0",
+    "@microsoft/rayfin-connector-fabric-graphql": "2.2.0",
+    "@microsoft/rayfin-connectors": "2.2.0",
     "@microsoft/rayfin-core": "1.36.2",
     "lucide-react": "1.69.0",
     "react": "19.3.1",
@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",
-    "@microsoft/rayfin-cli": "1.36.2",
+    "@microsoft/rayfin-cli": "2.2.0",
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "16.3.3",
     "@testing-library/user-event": "14.6.8",
